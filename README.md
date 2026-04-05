@@ -1,82 +1,76 @@
-# Privacy Policy for TheSmak
+# Terms of Service for TheSmak
 
-**Effective Date:** [04/04/2026]
+**Effective Date:** [04/04/20206]
 
-TheSmak (“we,” “our,” or “us”) respects your privacy. This Privacy Policy explains how information is handled when you use our app.
+Welcome to TheSmak (“we,” “our,” or “us”). By downloading or using TheSmak (the “App”), you agree to these Terms of Service (“Terms”). If you do not agree, please do not use the App.
 
-## 1. Overview
-TheSmak is a free, offline social simulation app. We do not require account creation and do not collect personal information directly from users. However, we use third-party services (such as advertising and analytics providers) that may collect certain data automatically.
+## 1. Description of Service
+TheSmak is a free, offline social simulation app that allows users to create mock profiles, posts, and interact with a simulated social feed for entertainment purposes only.
 
-## 2. Information We Collect
-### a. Personal Data
+The App does not provide real social networking services, and content created within the App is not shared with other users.
 
-We do **not** collect or store personal information such as your name, email address, or phone number.
+## 2. Eligibility
+You must be at least 4+ years old to use this App. By using TheSmak, you confirm that you meet this requirement.
 
-### b. Automatically Collected Data
-Third-party services integrated into the app may collect certain information automatically, including:
+## 3. Acceptable Use
+You agree not to use the App to:
 
-* Device type and operating system
-* General location (non-precise)
-* App usage data (interactions, session length, crashes)
-* Advertising identifiers (such as IDFA)
+* Violate any laws or regulations
+* Infringe on the rights of others
+* Attempt to reverse engineer, modify, or exploit the App
+* Use the App in any way that could harm its functionality or other users
 
-## 3. Advertising (Google AdMob)
-We use Google AdMob to display ads within the app.
+## 4. User Content
+TheSmak allows you to create simulated content (such as posts, profiles, and images).
 
-AdMob may collect and use data to:
+* All content is stored locally on your device
+* We do not review, store, or share your content
+* You are solely responsible for any content you create within the App
 
-* Show relevant (personalized) ads
-* Measure ad performance
-* Prevent fraud and abuse
+## 5. Advertising
+The App may display advertisements through third-party providers (such as Google AdMob).
 
-For more information, please review Google’s Privacy Policy:
-[https://policies.google.com/privacy](https://policies.google.com/privacy)
+* Ads may be personalized based on your preferences and permissions
+* We are not responsible for the content of third-party advertisements
 
-## 4. App Tracking Transparency (ATT) & IDFA
-When you first open TheSmak, we request permission through Apple’s App Tracking Transparency (ATT) framework.
-* If you **allow tracking**, we may use your device’s Identifier for Advertisers (IDFA) to provide **personalized ads**.
-* If you **deny tracking**, ads will still be shown but will be **non-personalized**.
+## 6. App Tracking Transparency
+We may request permission to track your activity across apps and websites for advertising purposes.
 
-You can change your tracking preference at any time in your device settings:
-**Settings → Privacy & Security → Tracking**
+* If you allow tracking, we may use your device’s advertising identifier (IDFA)
+* If you deny tracking, you will receive non-personalized ads
 
-## 5. Analytics
-We may use analytics tools (such as Firebase Analytics or similar services) to understand how users interact with the app.
+## 7. Intellectual Property
+All rights, title, and interest in and to TheSmak, including its design, features, and functionality, are owned by us.
 
-These tools may collect:
-* App usage behavior
-* Device information
-* Crash reports and performance data
+You may not copy, distribute, or create derivative works without our permission.
 
-This data helps us improve the app experience and fix issues. Analytics data is aggregated and does not directly identify you.
+## 8. Disclaimer of Warranties
+The App is provided “as is” and “as available” without warranties of any kind.
 
-## 6. Photo Library Access
-TheSmak may request access to your device’s photo library in order to:
-* Allow you to upload or use images within the app
+We do not guarantee that:
+* The App will always be available or error-free
+* The App will meet your expectations
 
-We do **not** collect, store, or upload your photos to any external servers. All photo usage remains local to your device unless otherwise stated.
+## 9. Limitation of Liability
+To the fullest extent permitted by law, we are not liable for any damages arising from your use of the App, including:
+* Loss of data
+* Device issues
+* Indirect or incidental damages
 
-## 7. Data Sharing
-We do not sell your personal data.
+## 10. Third-Party Services
+The App may include third-party services (such as advertising and analytics providers).
 
-However, third-party services (such as AdMob and analytics providers) may process data as described in their own privacy policies.
+We are not responsible for the practices or content of these third parties.
 
-## 8. Data Security
-We take reasonable measures to protect information processed through the app. However, no method of transmission or storage is 100% secure.
+## 11. Termination
+We reserve the right to suspend or terminate access to the App at any time, without notice, for any reason.
 
-## 9. Children’s Privacy
-We do not knowingly collect personal information from children.
+## 12. Changes to These Terms
+We may update these Terms from time to time. Continued use of the App after changes means you accept the updated Terms.
 
-## 10. Your Choices
-You can:
+## 13. Governing Law
+These Terms are governed by the laws of the United States, without regard to conflict of law principles.
 
-* Disable ad tracking via device settings
-* Deny permissions (such as photo access) at any time
-* Limit data collection through system privacy controls
-
-## 11. Changes to This Policy
-We may update this Privacy Policy from time to time. Updates will be reflected by the “Effective Date” above.
-
-## 12. Contact
-If you have any questions about this Privacy Policy, you can contact us at:
+## 14. Contact
+If you have any questions about these Terms, contact us at:
 [submitfortniteformula@gmail.com]
